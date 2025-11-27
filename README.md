@@ -1,12 +1,29 @@
-# React + Vite
+for SETUP:
+    # Clone
+    git clone https://github.com/Arpit-Git7/ProU-Frontend-Assessment.git
+    cd ProU-Frontend-Assessment
+    
+    # Install
+    npm install
+    
+    # Run
+    npm run dev
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Tech Stack used:
+    React 18 + Vite
+    Tailwind CSS
+    Recharts
+    React Router
 
-Currently, two official plugins are available:
+Website screenshots:
+    <img width="1905" height="825" alt="image" src="https://github.com/user-attachments/assets/f5a2c4f7-0ec5-475a-a8d6-bbd3b48fad2c" />
+    <img width="1893" height="861" alt="image" src="https://github.com/user-attachments/assets/41d86bb2-4d8c-496c-b4f9-b7f0a7a92eca" />
+    <img width="1919" height="859" alt="image" src="https://github.com/user-attachments/assets/89cd206d-3e5a-4c01-8a0e-1d0ed27a22db" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Bonus Features Implemented:
+    Analytics dashboard with metrics
+    Post management (create, edit, delete)
+    Search and filter posts
+    Folow and Connect feature
+    Like
+    Fully responsive
